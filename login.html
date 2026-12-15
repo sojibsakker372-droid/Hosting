@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOJIB BOT HOSTING</title><link rel="stylesheet" href="{{ url_for('static', path='style.css') }}"></head>
+<body class="login-bg"><main class="login-card"><img class="site-logo" src="{{ logo_url }}" alt="SOJIB logo"><p class="eyebrow">SECURE ACCESS</p><h1>SOJIB <span>BOT HOSTING</span></h1><p class="muted">Sign in with credentials provided by the administrator.</p>
+{% if error %}<div class="alert">{{ error }}</div>{% endif %}
+<form method="post" action="/login"><label>Username</label><input name="username" autocomplete="username" required><label>Password</label><input type="password" name="password" autocomplete="current-password" required><button class="primary full">Sign in <b>→</b></button></form>
+<p class="tiny muted">No public registration · Accounts are created by Admin</p><div class="music-box"><span>SOJIB MUSIC</span><audio data-site-music controls preload="none"><source src="{{ music_url }}" type="audio/mpeg">Your browser does not support audio.</audio><small data-music-fallback hidden>Music file not found. Check assets/158_music.mp3.</small></div><script src="/static/main.js" defer></script></main></body></html>
